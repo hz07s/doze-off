@@ -15,5 +15,4 @@
 
 ## Pendientes anotados
 - El APK final se firma con clave propia, fuera del repo (`instalar.md`, «Actualizar»). Falta que el dueño guarde una copia.
-- «Devolver a las 7:00» en una siesta que termina a las 7:35 espera al día siguiente. Avisarlo en la interfaz.
 - Android puede volver a arrancar en segundo plano una parte de una app ya cerrada. No se vigila después de terminar.
