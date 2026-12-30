@@ -1,0 +1,430 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- "Tú", plain words, a capital letter only at the start, and no exclamation marks. \u00A0 keeps a number with its unit. -->
+<resources>
+    <string name="brand_name" translatable="false">Dozeoff</string>
+
+    <!-- Common -->
+    <string name="back">Atrás</string>
+    <string name="go_back">Volver</string>
+    <string name="cancel">Cancelar</string>
+    <string name="save">Guardar</string>
+    <string name="done">Listo</string>
+    <string name="change">Cambiar</string>
+    <string name="open">Abrir</string>
+    <string name="edit">Editar</string>
+    <string name="undo">Deshacer</string>
+    <string name="next">Siguiente</string>
+    <string name="skip">Saltar</string>
+    <string name="not_now">Ahora no</string>
+    <string name="understood">Entendido</string>
+    <string name="leave">No tocar</string>
+    <string name="list_and">%1$s y %2$s</string>
+    <string name="list_and_before_i">%1$s e %2$s</string>
+    <!-- %1$s: what is being changed -->
+    <string name="less">Menos: %1$s</string>
+    <string name="more">Más: %1$s</string>
+    <string name="choose_exact">elegir el valor exacto</string>
+    <string name="percent">%1$d\u00A0%%</string>
+
+    <!-- Hours and durations -->
+    <string name="clock_am">%1$s\u00A0a.\u00A0m.</string>
+    <string name="clock_pm">%1$s\u00A0p.\u00A0m.</string>
+    <string name="am">a.\u00A0m.</string>
+    <string name="pm">p.\u00A0m.</string>
+    <string name="at_one">a la %1$s</string>
+    <string name="at_many">a las %1$s</string>
+    <string name="duration_seconds">%1$d\u00A0s</string>
+    <string name="duration_minutes">%1$d\u00A0min</string>
+    <string name="duration_hours">%1$d\u00A0h</string>
+    <string name="duration_both">%1$d\u00A0h\u00A0%2$d\u00A0min</string>
+    <plurals name="spoken_hours">
+        <item quantity="one">%1$d hora</item>
+        <item quantity="many">%1$d horas</item>
+        <item quantity="other">%1$d horas</item>
+    </plurals>
+    <plurals name="spoken_minutes">
+        <item quantity="one">%1$d minuto</item>
+        <item quantity="many">%1$d minutos</item>
+        <item quantity="other">%1$d minutos</item>
+    </plurals>
+    <string name="hour">Hora</string>
+    <string name="hours">Horas</string>
+    <string name="minutes">Minutos</string>
+    <string name="unit_hours">h</string>
+    <string name="unit_minutes">min</string>
+    <string name="type_it">Escribir</string>
+    <string name="use_wheel">Usar la rueda</string>
+    <string name="at_most">Como máximo, %1$s.</string>
+
+    <!-- First screen -->
+    <string name="goal_after">En un tiempo</string>
+    <string name="goal_at">A una hora</string>
+    <string name="start">Empezar</string>
+    <string name="will_end">Terminará %1$s</string>
+    <string name="will_end_in">Terminará en %1$s</string>
+    <string name="choose_a_minute">Elige al menos 1\u00A0minuto</string>
+    <string name="profiles">Perfiles</string>
+    <string name="settings">Ajustes</string>
+    <string name="when_time_comes">Al llegar la hora</string>
+    <string name="edit_named">Editar el perfil %1$s</string>
+    <string name="missing_access">Falta permiso para %1$s. Lo demás funcionará.</string>
+    <string name="give_access">Dar permiso</string>
+    <string name="see_access">Ver permisos</string>
+    <string name="cannot_ask">Sin notificaciones no verías la pregunta de antes de terminar, y se apagaría todo aunque no te hayas dormido. Un perfil sin esa pregunta sí puede empezar.</string>
+    <string name="allow_first">Primero permite las notificaciones</string>
+    <string name="allow_notifications">Permitir notificaciones</string>
+    <string name="no_profiles">No tienes perfiles</string>
+    <string name="last_stopped">«%1$s» se detuvo a la mitad %2$s</string>
+    <string name="last_ended">«%1$s» terminó %2$s</string>
+    <string name="see_report">Ver qué se hizo</string>
+    <string name="forget_last">Quitar este mensaje</string>
+
+    <!-- What a profile does. They are joined: "Detiene lo que suena, apaga Wi-Fi y bloquea la pantalla." -->
+    <string name="does_nothing">No hace nada al terminar. Edita el perfil para elegir qué apagar.</string>
+    <string name="does_stop_media">detiene lo que suena</string>
+    <string name="does_silence">silencia %1$s</string>
+    <string name="does_volume">pone %1$s al %2$d\u00A0%%</string>
+    <string name="does_brightness">pone el brillo al %1$d\u00A0%%</string>
+    <string name="does_timeout">apaga la pantalla a los %1$s sin uso</string>
+    <string name="does_dnd">activa No molestar (%1$s)</string>
+    <string name="does_off">apaga %1$s</string>
+    <string name="does_off_sync">la sincronización</string>
+    <string name="does_close_on_screen">cierra la app que esté en pantalla</string>
+    <string name="does_close_used_but_messaging">cierra las apps que usaste (menos las de mensajes)</string>
+    <string name="does_close_used">cierra las apps que usaste</string>
+    <plurals name="does_close_chosen">
+        <item quantity="one">cierra la app que elegiste</item>
+        <item quantity="many">cierra las %1$d apps que elegiste</item>
+        <item quantity="other">cierra las %1$d apps que elegiste</item>
+    </plurals>
+    <string name="does_home">vuelve al inicio</string>
+    <string name="does_lock">bloquea la pantalla</string>
+    <string name="wifi">Wi-Fi</string>
+    <string name="bluetooth">Bluetooth</string>
+    <string name="volume_media">multimedia</string>
+    <string name="volume_ring">el timbre</string>
+    <string name="volume_notification">las notificaciones</string>
+    <string name="volume_system">los sonidos del sistema</string>
+    <string name="volume_alarm">las alarmas</string>
+    <string name="risk_silence">Con silencio total, tu despertador tampoco sonará.</string>
+    <string name="risk_alarm">Con las alarmas al 0\u00A0%, puede que tu despertador no se oiga.</string>
+    <string name="fade_summary">Baja el volumen poco a poco los últimos %1$s.</string>
+    <string name="warning_none">No pregunta antes de terminar.</string>
+    <string name="warning_silent">Pregunta %1$s antes, sin sonido.</string>
+    <string name="warning_vibrate">Pregunta %1$s antes, con vibración.</string>
+    <string name="warning_sound">Pregunta %1$s antes, con sonido.</string>
+    <string name="tomorrow">mañana %1$s</string>
+    <string name="day_after_tomorrow">pasado mañana %1$s</string>
+    <string name="long_restore">Todo quedará cambiado más de %1$s, hasta %2$s. Si es una siesta, elige otra hora o devuélvelo a mano.</string>
+    <string name="restore_summary_by_hand">Lo que cambia se queda así hasta que tú lo devuelvas.</string>
+    <string name="restore_summary_after">Deja todo como estaba %1$s después.</string>
+    <string name="restore_summary_at">Deja todo como estaba %1$s.</string>
+
+    <!-- What does not work without a permission. They are joined after "Falta permiso para". -->
+    <string name="lost_warning">preguntarte antes</string>
+    <string name="lost_countdown">mostrar la cuenta regresiva</string>
+    <string name="lost_dnd">activar No molestar</string>
+    <string name="lost_silence">silenciar el celular</string>
+    <string name="lost_brightness">cambiar el brillo</string>
+    <string name="lost_timeout">cambiar el tiempo de pantalla</string>
+    <string name="lost_close">cerrar apps</string>
+    <string name="lost_home">volver al inicio</string>
+    <string name="lost_lock">bloquear la pantalla</string>
+    <string name="lost_battery">seguir funcionando con la pantalla apagada</string>
+    <string name="lost_autostart">iniciarse solo</string>
+
+    <!-- Running -->
+    <string name="left_spoken">Tiempo restante: %1$s</string>
+    <string name="ends">Termina %1$s</string>
+    <string name="will_ask">Preguntará %1$s.</string>
+    <string name="already_asked">Ya preguntó. Terminará sin volver a avisar.</string>
+    <string name="plus">+%1$s</string>
+    <string name="extend_spoken">Alargar %1$s</string>
+    <string name="change_end">Cambiar cuándo termina</string>
+    <string name="finish_now">Apagar ya</string>
+    <string name="finish_now_title">¿Apagar ya?</string>
+    <string name="finish_now_confirm">Sí, apagar ya</string>
+    <string name="executing">Terminando</string>
+    <string name="executing_explained">Suele tardar unos segundos. Si lo detienes, lo que falte no se hace. Si sigues, vuelve lo que cambió y el temporizador continúa.</string>
+    <string name="executing_apps">Para cerrar apps, la pantalla se pone negra un momento. Si la tocas, se detiene.</string>
+    <string name="stop">Detener</string>
+
+    <!-- The question -->
+    <string name="question">¿Sigues ahí?</string>
+    <string name="question_bar">Perfil %1$s</string>
+    <string name="question_explained">Si no respondes, %1$s se hará esto:</string>
+    <string name="keep_going">Seguir %1$s más</string>
+    <string name="cancel_tonight">Cancelar por hoy</string>
+
+    <!-- Finished -->
+    <string name="ended">Terminó %1$s</string>
+    <string name="report_all_good">Se hizo todo lo que pediste.</string>
+    <plurals name="report_some_failed">
+        <item quantity="one">Una cosa no se pudo hacer. Está primero en la lista.</item>
+        <item quantity="many">%1$d cosas no se pudieron hacer. Están primero en la lista.</item>
+        <item quantity="other">%1$d cosas no se pudieron hacer. Están primero en la lista.</item>
+    </plurals>
+    <string name="report_interrupted">El celular detuvo a Dozeoff a la mitad, así que no se sabe qué llegó a hacer. En Permisos puedes ver cómo evitarlo.</string>
+    <string name="does_nothing_done">Este perfil no tiene nada que hacer al terminar.</string>
+    <string name="restore_now">Dejar como estaba</string>
+    <string name="restores_at">Lo que cambió vuelve solo a como estaba %1$s.</string>
+    <string name="restores_by_hand">Lo que cambió se queda así hasta que tú lo devuelvas.</string>
+    <string name="restored_at">Lo que cambió volvió a como estaba %1$s.</string>
+    <string name="restoring">Dejando todo como estaba.</string>
+    <string name="restore_other_output">Sin devolver: %1$s. Ahora el sonido sale por otro lado. Conecta los audífonos o el parlante que usabas y toca «Dejar como estaba».</string>
+    <string name="restore_failed">No se pudo devolver: %1$s. Inténtalo otra vez o cámbialo a mano.</string>
+    <string name="step_media">Sonido</string>
+    <string name="step_apps">Apps</string>
+    <string name="step_home">Volver al inicio</string>
+    <string name="step_lock">Bloqueo de pantalla</string>
+    <string name="step_auto_brightness">Brillo automático</string>
+    <string name="step_volume_media">Volumen multimedia</string>
+    <string name="step_volume_ring">Volumen del timbre</string>
+    <string name="step_volume_notification">Volumen de notificaciones</string>
+    <string name="step_volume_system">Volumen del sistema</string>
+    <string name="step_volume_alarm">Volumen de alarmas</string>
+    <string name="report_done_media">Se detuvo lo que sonaba.</string>
+    <string name="report_done_home">Quedó en la pantalla de inicio.</string>
+    <string name="report_done_lock">La pantalla quedó bloqueada.</string>
+    <string name="report_done_off">Se apagó.</string>
+    <string name="report_done_paused">Se desactivó.</string>
+    <string name="report_done_dnd">Se activó: %1$s.</string>
+    <string name="report_done_percent">Quedó al %1$d\u00A0%%.</string>
+    <string name="report_done_timeout">La pantalla se apaga a los %1$s sin uso.</string>
+    <string name="report_already">Ya estaba así.</string>
+    <string name="report_nothing_playing">No sonaba nada.</string>
+    <string name="report_no_apps">No había apps que cerrar.</string>
+    <plurals name="report_closed">
+        <item quantity="one">Se cerró %2$s.</item>
+        <item quantity="many">Se cerraron %1$d: %2$s.</item>
+        <item quantity="other">Se cerraron %1$d: %2$s.</item>
+    </plurals>
+    <string name="report_no_access">No se hizo: falta el permiso «%1$s».</string>
+    <string name="report_locked">No se hizo: el celular estaba bloqueado.</string>
+    <string name="report_locked_apps">No se cerraron: el celular estaba bloqueado. Para la próxima, déjalo con la pantalla encendida.</string>
+    <string name="report_failed">No se hizo: se detuvo a la mitad, había una llamada o Android no lo permitió.</string>
+    <string name="report_failed_radio">No se hizo: se detuvo a la mitad, había una llamada o Android no lo permitió. Puedes apagarlo a mano.</string>
+    <string name="report_apps_locked">Sin cerrar: %1$s. El celular estaba bloqueado; para la próxima, déjalo con la pantalla encendida.</string>
+    <string name="report_apps_no_access">Sin cerrar: %1$s. Falta el permiso de accesibilidad.</string>
+    <string name="report_apps_protected">Sin cerrar a propósito: %1$s. Cerrarlas te dejaría sin alarmas, mensajes, teclado o un permiso.</string>
+    <string name="report_other_output">No se tocó: el sonido sale por otro lado.</string>
+    <string name="report_unsupported">Este celular no lo tiene.</string>
+    <string name="needs_android_9">No disponible: necesita Android 9 o posterior.</string>
+    <string name="no_wifi">No disponible: este celular no tiene Wi-Fi.</string>
+    <string name="no_bluetooth">No disponible: este celular no tiene Bluetooth.</string>
+    <string name="no_volume">El volumen de este aparato es fijo: no se puede bajar.</string>
+    <string name="no_vibration">Este aparato no vibra. Elige «Suena» para oír la pregunta.</string>
+    <string name="report_apps_failed">Sin cerrar: %1$s. Se detuvo a la mitad, había una llamada o Android no lo permitió.</string>
+
+    <!-- Missed -->
+    <string name="missed">No se apagó nada</string>
+    <string name="missed_explained">«%1$s» tenía que terminar %2$s, pero el celular estaba apagado o detuvo a Dozeoff. Cuando pudo seguir ya era tarde, y prefirió no tocar nada.</string>
+    <string name="missed_cannot_ask">«%1$s» tenía que terminar %2$s, pero no se te pudo preguntar antes. Podías estar usando el celular, así que Dozeoff prefirió no tocar nada.</string>
+    <string name="missed_allow">Permite las notificaciones para que la próxima vez veas la pregunta.</string>
+    <string name="missed_advice">Si el celular estaba encendido, revisa los pasos para que no detenga a Dozeoff.</string>
+
+    <!-- Profiles -->
+    <string name="create_profile">Crear perfil</string>
+    <string name="no_profiles_long">No tienes perfiles. Crea uno para decidir qué se apaga y cuándo.</string>
+    <!-- %1$s: name of a profile -->
+    <string name="options_of">Opciones de %1$s</string>
+    <string name="move_up">Subir</string>
+    <string name="move_down">Bajar</string>
+    <string name="duplicate">Duplicar</string>
+    <string name="delete">Eliminar</string>
+    <string name="copy_of">%1$s, copia</string>
+    <string name="deleted">Perfil «%1$s» eliminado</string>
+
+    <!-- Editor -->
+    <string name="new_profile">Perfil nuevo</string>
+    <string name="edit_profile">Editar perfil</string>
+    <string name="editing_running">Este perfil está en marcha. Los cambios valdrán la próxima vez que lo uses.</string>
+    <string name="unsaved">¿Guardar los cambios?</string>
+    <string name="unsaved_explained">Cambiaste este perfil y todavía no lo guardaste.</string>
+    <string name="discard">Descartar los cambios</string>
+    <string name="keep_editing">Seguir editando</string>
+    <string name="section_name">Nombre e icono</string>
+    <string name="name">Nombre</string>
+    <string name="icon_moon">Luna</string>
+    <string name="icon_bed">Cama</string>
+    <string name="icon_film">Película</string>
+    <string name="icon_music">Música</string>
+    <string name="icon_book">Libro</string>
+    <string name="icon_headphones">Audífonos</string>
+    <string name="icon_sofa">Sofá</string>
+    <string name="icon_leaf">Hoja</string>
+    <string name="icon_bolt">Rayo</string>
+    <string name="icon_star">Estrella</string>
+    <string name="section_time">Tiempo</string>
+    <string name="proposed_time">Tiempo propuesto</string>
+    <string name="section_warning">Pregunta antes de terminar</string>
+    <string name="ask_before">Preguntar antes</string>
+    <string name="ask_before_explained">Si no respondes, entiende que te dormiste y sigue adelante. Durante una llamada espera 10\u00A0minutos y vuelve a preguntar.</string>
+    <string name="no_warning">Sin preguntar</string>
+    <string name="no_warning_explained">Sin la pregunta, al llegar la hora actuará aunque no te hayas dormido.</string>
+    <string name="alert">Cómo avisa</string>
+    <string name="alert_silent">Sin sonido</string>
+    <string name="alert_vibrate">Vibra</string>
+    <string name="alert_sound">Suena</string>
+    <string name="test_warning">Probar aviso</string>
+    <string name="test_warning_explained">Comprueba que la pregunta aparece encima de otras apps y que la notas. En algunos celulares, como los Xiaomi, hay que activar las notificaciones flotantes, y Dozeoff no puede saber si lo están.</string>
+    <string name="extend_options">Botones para alargar</string>
+    <string name="extend_options_explained">Elige de 1 a 4. Los dos primeros salen también en la notificación.</string>
+    <string name="section_fade">Bajar el volumen</string>
+    <string name="fade">Bajar poco a poco</string>
+    <string name="fade_explained">El volumen multimedia baja hasta cero durante los últimos minutos.</string>
+    <string name="no_fade">No bajar</string>
+
+    <string name="section_sound_apps">Sonido y apps</string>
+    <string name="stop_media">Detener lo que suena</string>
+    <string name="stop_media_explained">Pausa la música o el video de cualquier app.</string>
+    <string name="close_apps">Cerrar apps</string>
+    <string name="close_none">No cerrar ninguna</string>
+    <string name="close_on_screen">La que esté en pantalla</string>
+    <string name="close_on_screen_explained">Solo la que tengas abierta al llegar la hora.</string>
+    <string name="close_used">Las que usaste</string>
+    <string name="close_used_explained">Todas las que abriste desde que empezó el temporizador.</string>
+    <string name="close_chosen">Solo las que elijas</string>
+    <string name="close_chosen_explained">Una lista fija, las hayas usado o no.</string>
+    <string name="close_limit">Para cerrar apps, el celular tiene que estar desbloqueado al llegar la hora. Si la pantalla ya se bloqueó, solo se detiene el sonido.\n\nUna app cerrada no recibe mensajes, llamadas ni recordatorios hasta que la abras.</string>
+    <string name="keep_messaging">Dejar abiertas las de mensajes</string>
+    <string name="keep_messaging_explained">WhatsApp, Telegram y otras de mensajes y llamadas.</string>
+    <string name="chosen_apps">Apps que se cierran</string>
+    <string name="chosen_apps_explained">Marca las que quieres cerrar.</string>
+    <string name="none_chosen">Todavía no elegiste ninguna</string>
+    <string name="never_closed">Nunca se cierra: te quedarías sin alarmas, mensajes, teclado o un permiso.</string>
+    <string name="receives_nothing">Cerrada no recibe nada hasta que la abras.</string>
+    <string name="keep_apps">No cerrar nunca</string>
+    <string name="keep_apps_explained">Marca las que deben seguir abiertas, como la que registra tu sueño.</string>
+    <string name="none_kept">Ninguna</string>
+    <string name="search_app">Buscar app</string>
+    <string name="no_app_found">Sin resultados para «%1$s».</string>
+    <string name="not_installed">Ya no está instalada</string>
+
+    <string name="section_connections">Conexiones</string>
+    <string name="turn_off_wifi">Apagar Wi-Fi</string>
+    <string name="turn_off_bluetooth">Apagar Bluetooth</string>
+    <string name="bluetooth_limit">Desconecta también relojes, audífonos y parlantes.</string>
+    <string name="bluetooth_returns">En algunos celulares con Android 14 o posterior, Bluetooth se vuelve a encender solo %1$s. Se cambia en los ajustes de Bluetooth.</string>
+    <string name="bluetooth_speaker">Si algo sigue sonando al apagar Bluetooth, sonará por el altavoz del celular. Para evitarlo, activa «Detener lo que suena».</string>
+    <string name="turn_off_sync">Pausar la sincronización</string>
+    <string name="sync">Sincronización</string>
+    <string name="sync_explained">El correo, los contactos y las fotos de tus cuentas dejan de actualizarse solos.</string>
+
+    <string name="section_quiet">Silencio</string>
+    <string name="dnd">No molestar</string>
+    <string name="dnd_priority">solo lo prioritario</string>
+    <string name="dnd_priority_explained">Pasan las llamadas, los mensajes y las alarmas que tengas como prioritarios en Android.</string>
+    <string name="dnd_alarms">solo alarmas</string>
+    <string name="dnd_alarms_explained">Nada suena ni vibra, salvo el despertador y lo que reproduzcas.</string>
+    <string name="dnd_silence">silencio total</string>
+    <string name="dnd_silence_explained">Nada suena ni vibra. Tampoco tu despertador.</string>
+    <string name="silence_warning">Con silencio total tu despertador no sonará. Si lo necesitas, elige «solo alarmas».</string>
+    <string name="alarm_warning">Esto cambia el volumen de tu despertador. Comprueba que a ese volumen te despierta.</string>
+    <string name="alarm_zero_warning">Con las alarmas al 0\u00A0%, puede que tu despertador no se oiga.</string>
+
+    <string name="section_screen">Pantalla</string>
+    <string name="brightness">Brillo</string>
+    <string name="brightness_explained">También desactiva el brillo automático.</string>
+    <string name="timeout">Tiempo de pantalla</string>
+    <string name="go_home">Volver al inicio</string>
+    <string name="go_home_explained">Sale de la app que esté abierta.</string>
+    <string name="lock_screen">Bloquear la pantalla</string>
+    <string name="lock_screen_explained">Es lo último que se hace.</string>
+
+    <string name="section_restore">Dejar todo como estaba</string>
+    <string name="restore_by_hand">A mano</string>
+    <string name="restore_by_hand_explained">Con un botón en la primera pantalla.</string>
+    <string name="restore_after">Después de un tiempo</string>
+    <string name="restore_after_time">Tiempo después de terminar</string>
+    <string name="restore_at">A una hora</string>
+    <string name="restore_at_time">Hora</string>
+    <string name="restore_explained">Vuelven las conexiones, los volúmenes, No molestar y la pantalla. Lo que cambies tú después no se toca, y las apps cerradas no se abren de nuevo.</string>
+
+    <!-- Permissions -->
+    <string name="access">Permisos</string>
+    <string name="access_short">Qué permite hacer cada uno</string>
+    <string name="access_intro">Solo hacen falta los que usan tus perfiles. Sin notificaciones no puede empezar un perfil que pregunta antes; sin los demás, el resto sigue funcionando.</string>
+    <string name="access_notifications">Notificaciones</string>
+    <string name="access_dnd">No molestar</string>
+    <string name="access_write_settings">Cambiar ajustes del sistema</string>
+    <string name="access_accessibility">Accesibilidad</string>
+    <string name="access_battery">Batería sin restricciones</string>
+    <string name="access_autostart">Inicio automático</string>
+    <string name="purpose_notifications">Para preguntarte antes de terminar y mostrar cuánto falta.</string>
+    <string name="purpose_dnd">Para activar No molestar y silenciar el timbre y las notificaciones.</string>
+    <string name="purpose_write_settings">Para cambiar el brillo y el tiempo de pantalla.</string>
+    <string name="purpose_accessibility">Para cerrar apps, volver al inicio y bloquear la pantalla.</string>
+    <string name="purpose_battery">Para que Android no detenga el temporizador con la pantalla apagada.</string>
+    <string name="purpose_autostart">Para que tu marca de celular no cierre Dozeoff ni le impida apagar cosas.</string>
+    <string name="granted">Permitido</string>
+    <string name="not_granted">Falta</string>
+    <string name="unknown_state">Android no dice si está permitido. Compruébalo tú.</string>
+    <string name="used_by">Lo usan: %1$s</string>
+    <string name="used_by_none">Ningún perfil lo usa ahora</string>
+    <string name="brand_guide">Pasos para tu celular</string>
+    <string name="brand_guide_explained">Android y algunas marcas limitan lo que hacen las apps para ahorrar batería o por seguridad. Con estos pasos dejan trabajar a Dozeoff.</string>
+    <string name="accessibility_title">Permiso de accesibilidad</string>
+    <string name="accessibility_why">Android no deja que una app cierre a otras. La única forma es pulsar los botones por ti, y para eso existe este permiso.</string>
+    <string name="accessibility_does">Para qué lo usa Dozeoff</string>
+    <string name="accessibility_does_text">Al llegar la hora abre los ajustes de cada app y pulsa «Forzar detención». También vuelve al inicio y bloquea la pantalla. Mientras tanto anota qué apps abres, para saber cuáles cerrar.</string>
+    <string name="accessibility_honest">Qué debes saber</string>
+    <string name="accessibility_honest_text">Es un permiso amplio: Android te avisará que la app podrá ver la pantalla y actuar por ti. Dozeoff no lee tus mensajes ni lo que escribes, y no tiene permiso de internet, así que nada sale del celular. Puedes quitárselo cuando quieras; el resto seguirá funcionando.</string>
+    <string name="accessibility_steps">Cómo darlo</string>
+    <string name="accessibility_steps_text">En la pantalla que se abrirá, busca Dozeoff en la lista de apps instaladas o descargadas, entra y actívalo.</string>
+    <string name="restricted">Si dice «Ajuste restringido» o «Configuración restringida»</string>
+    <string name="restricted_text">Android bloquea este permiso en las apps que no vienen de una tienda. Primero intenta activarlo una vez. Después abre la información de Dozeoff en Ajustes, Apps, toca los tres puntos de arriba y elige «Permitir ajustes restringidos» o «Permitir configuración restringida». Luego vuelve aquí.</string>
+    <string name="advanced_protection">Si usas Protección avanzada</string>
+    <string name="advanced_protection_text">Ese modo de Android no deja dar este permiso a apps como Dozeoff. Mientras esté activo no se podrán cerrar apps ni bloquear la pantalla; lo demás funciona.</string>
+    <string name="open_settings">Abrir accesibilidad</string>
+
+    <!-- Settings -->
+    <string name="theme">Tema</string>
+    <string name="theme_system">El del celular</string>
+    <string name="theme_light">Claro</string>
+    <string name="theme_dark">Oscuro</string>
+    <string name="theme_black">Negro</string>
+    <string name="clock_format">Reloj</string>
+    <string name="clock_auto">Automático</string>
+    <string name="clock_12">12\u00A0h</string>
+    <string name="clock_24">24\u00A0h</string>
+    <string name="general">General</string>
+    <string name="haptics">Vibrar al tocar</string>
+    <string name="haptics_explained">Un toque leve en la rueda y los botones. No cambia la vibración de la pregunta.</string>
+    <string name="show_report">Mostrar qué se hizo</string>
+    <string name="show_report_explained">La primera vez que abres la app después de terminar.</string>
+
+    <!-- About -->
+    <string name="about">Acerca de</string>
+    <string name="about_short">Límites, privacidad y licencias</string>
+    <string name="not_allowed">Lo que Android no permite</string>
+    <string name="not_allowed_explained">Ninguna app normal puede apagar esto por ti. No es un permiso que falte.</string>
+    <string name="no_mobile_data">Datos móviles</string>
+    <string name="no_mobile_data_text">Si apagas Wi-Fi y los datos están encendidos, el celular seguirá conectado por ellos.</string>
+    <string name="no_airplane">Modo avión</string>
+    <string name="no_airplane_text">Solo lo puedes activar tú, desde los ajustes rápidos.</string>
+    <string name="no_location">Ubicación</string>
+    <string name="no_location_text">Se apaga desde los ajustes rápidos.</string>
+    <string name="no_battery_saver">Ahorro de batería</string>
+    <string name="no_battery_saver_text">En los ajustes de batería puedes hacer que se active solo al llegar a un porcentaje.</string>
+    <string name="privacy">Privacidad</string>
+    <string name="privacy_text">Dozeoff no tiene permiso de internet. Tus perfiles y ajustes se guardan solo en este celular.</string>
+    <string name="licences">Licencias</string>
+    <string name="licence_font">Letra Archivo</string>
+    <string name="licence_font_text">SIL Open Font License 1.1</string>
+    <string name="licence_icons">Iconos Lucide</string>
+    <string name="licence_icons_text">ISC y MIT</string>
+    <string name="version">Versión %1$s</string>
+
+    <!-- First use -->
+    <string name="start_using">Empezar a usarla</string>
+    <string name="welcome_title">Duérmete: lo demás se apaga solo</string>
+    <string name="welcome_text">Elige un tiempo o una hora. Al llegar, Dozeoff detiene el sonido, cierra apps, apaga conexiones y bloquea la pantalla. Tú decides qué hace cada perfil.</string>
+    <string name="welcome_ask_title">Antes de apagar, pregunta</string>
+    <string name="welcome_ask_text">Así no te corta la película si no te has dormido.</string>
+    <string name="welcome_ask_1">Un rato antes te pregunta si sigues ahí. Tú decides cuánto antes.</string>
+    <string name="welcome_ask_2">Si respondes, alargas el tiempo o lo cancelas. Si no, entiende que te dormiste y sigue adelante.</string>
+    <string name="welcome_ask_3">Después puede dejar todo como estaba, a la hora que elijas o con un botón.</string>
+    <string name="welcome_access_title">Permisos</string>
+    <string name="welcome_access_text">Puedes darlos ahora o más tarde, desde Ajustes. El de notificaciones hace falta para preguntarte antes de apagar.</string>
+</resources>

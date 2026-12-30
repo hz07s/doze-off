@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="dozeoff_channel_progress">Cuenta regresiva</string>
+    <string name="dozeoff_channel_progress_about">Lo que falta para terminar, siempre a la vista.</string>
+    <string name="dozeoff_channel_ask_silent">Pregunta sin sonido</string>
+    <string name="dozeoff_channel_ask_vibrate">Pregunta con vibración</string>
+    <string name="dozeoff_channel_ask_sound">Pregunta con sonido suave</string>
+    <string name="dozeoff_channel_ask_about">Pregunta si sigues ahí antes de terminar.</string>
+    <string name="dozeoff_channel_problems">Problemas</string>
+    <string name="dozeoff_channel_problems_about">Lo que no se pudo devolver a como estaba.</string>
+
+    <string name="dozeoff_ask_title">¿Sigues ahí?</string>
+    <!-- 1: profile, 2: hour -->
+    <string name="dozeoff_ask_text">Si no respondes, «%1$s» seguirá adelante a las %2$s.</string>
+    <string name="dozeoff_sample_text">Es solo una prueba. Así verás la pregunta antes de terminar.</string>
+    <string name="dozeoff_sample_seen">Listo</string>
+    <string name="dozeoff_extend_minutes">+%1$d min</string>
+    <string name="dozeoff_extend_hours">+%1$d h</string>
+    <string name="dozeoff_cancel">Cancelar</string>
+    <string name="dozeoff_stop">Detener</string>
+
+    <!-- 1: profile, 2: hour -->
+    <string name="dozeoff_counting_title">«%1$s» a las %2$s</string>
+    <string name="dozeoff_counting_text">Toca para verlo o cambiarlo.</string>
+    <string name="dozeoff_finishing_title">Aplicando «%1$s»</string>
+    <string name="dozeoff_finishing_text">Puedes detenerlo a la mitad.</string>
+    <string name="dozeoff_restoring_title">Devolviendo tus ajustes</string>
+    <string name="dozeoff_preparing_title">Preparando el temporizador</string>
+    <string name="dozeoff_not_asked_title">No se hizo nada</string>
+    <!-- 1: profile -->
+    <string name="dozeoff_not_asked_text">«%1$s» no siguió adelante porque no se te pudo preguntar antes. Revisa las notificaciones y No molestar.</string>
+    <string name="dozeoff_restore_failed_title">No se pudo devolver todo</string>
+    <string name="dozeoff_restore_failed_text">Cámbialo a mano: %1$s.</string>
+
+    <string name="dozeoff_setting_wifi">Wi-Fi</string>
+    <string name="dozeoff_setting_bluetooth">Bluetooth</string>
+    <string name="dozeoff_setting_sync">sincronización</string>
+    <string name="dozeoff_setting_dnd">No molestar</string>
+    <string name="dozeoff_setting_volume_media">volumen multimedia</string>
+    <string name="dozeoff_setting_volume_ring">volumen del tono de llamada</string>
+    <string name="dozeoff_setting_volume_notification">volumen de notificaciones</string>
+    <string name="dozeoff_setting_volume_system">volumen del sistema</string>
+    <string name="dozeoff_setting_volume_alarm">volumen de alarmas</string>
+    <string name="dozeoff_setting_brightness">brillo</string>
+    <string name="dozeoff_setting_screen_timeout">tiempo de pantalla</string>
+
+    <string name="dozeoff_accessibility_label">Dozeoff: cerrar apps y bloquear</string>
+    <string name="dozeoff_accessibility_summary">Cierra tus apps y bloquea la pantalla cuando termina el temporizador.</string>
+    <string name="dozeoff_accessibility_description">Android no deja que una app cierre otras, así que Dozeoff lo hace como lo harías tú: abre los ajustes de cada app y pulsa «Forzar detención». También vuelve al inicio y bloquea la pantalla.\n\nPara eso necesita saber qué app está abierta y leer los botones de los ajustes. Solo pulsa botones cuando termina un temporizador que tú pusiste. No lee tus mensajes ni lo que escribes. Recuerda qué apps abriste solo mientras corre un temporizador. Los nombres de las que cerró quedan en el resumen de la noche, dentro de este celular, hasta que lo descartes. Nada sale de él.\n\nSi lo apagas, el resto sigue funcionando.</string>
+    <string name="dozeoff_closing_title">Cerrando tus apps</string>
+    <string name="dozeoff_closing_text">Toca la pantalla para detenerlo</string>
+
+    <string name="dozeoff_no_screen">Este celular no deja abrir esa pantalla. Búscala en Ajustes.</string>
+
+    <!-- 1: name of the app -->
+    <string name="dozeoff_guide_restricted">Accesibilidad: actívala primero en Ajustes. Si sale «Configuración restringida» o «Ajuste restringido», abre la información de %1$s, toca los tres puntos de arriba, elige «Permitir configuración restringida» o «Permitir ajustes restringidos», y vuelve a activarla.</string>
+    <string name="dozeoff_guide_xiaomi_autostart">Inicio automático (o «Autoencendido en segundo plano»): actívalo para %1$s. Sin él, no seguirá después de reiniciar el celular.</string>
+    <string name="dozeoff_guide_xiaomi_popups">Otros permisos: permite «Abrir nuevas ventanas mientras se ejecuta en segundo plano» y «Mostrar en pantalla de bloqueo». Sin el primero, %1$s no puede cerrar otras apps.</string>
+    <string name="dozeoff_guide_xiaomi_radios">Otros permisos: pon en «Permitir siempre» los de cambiar la conectividad Wi-Fi y Bluetooth. Si quedan en «Preguntar siempre», el celular espera una respuesta que nadie va a dar mientras duermes.</string>
+    <string name="dozeoff_guide_xiaomi_battery">Ahorro de batería: elige «Sin restricciones», y apaga «Pausar actividad de la app si no se usa».</string>
+    <string name="dozeoff_guide_xiaomi_notifications">Notificaciones: activa las flotantes, las de la pantalla de bloqueo, el sonido y la vibración. Así verás la pregunta antes de terminar.</string>
+    <string name="dozeoff_guide_xiaomi_recents">En Recientes, mantén presionada %1$s y toca el candado, para que «Limpiar» no la cierre.</string>
+    <string name="dozeoff_guide_huawei_start">Inicio de aplicaciones: desactiva «Administrar automáticamente» para %1$s y activa las tres opciones que salen.</string>
+    <string name="dozeoff_guide_oppo_battery">Uso de la batería: activa «Permitir actividad en segundo plano» y «Permitir inicio automático» para %1$s.</string>
+    <string name="dozeoff_guide_vivo_autostart">Inicio automático: activa %1$s.</string>
+    <string name="dozeoff_guide_vivo_battery">Batería: permite el consumo en segundo plano de %1$s.</string>
+    <string name="dozeoff_guide_transsion_autostart">Phone Master → Inicio automático: activa %1$s.</string>
+    <string name="dozeoff_guide_samsung_sleep">En Ajustes → Batería → Límites de uso en segundo plano, agrega %1$s a «Apps que nunca se suspenden».</string>
+</resources>

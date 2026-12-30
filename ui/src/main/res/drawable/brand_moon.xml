@@ -1,0 +1,4 @@
+<!-- The moon of the launcher icon. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="42dp" android:height="42dp" android:viewportWidth="37" android:viewportHeight="37">
+    <path android:fillColor="#FF000000" android:pathData="M36.49,22.79 A18.5,18.5 0 1,1 18.69,0 A14.5,14.5 0 1,0 36.49,22.79 Z" />
+</vector>
